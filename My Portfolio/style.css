@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    height: 80vh;
+    background: linear-gradient(to right, #158137, #00f2fe);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.profile-img {
+    width: 200px;
+    height: auto; /* important */
+    border-radius: 50%;
+    object-fit: contain; /* show full image */
+    margin-bottom: 20px;
+    border: 4px solid white;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Projects */
+/* Projects Section */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.project-card {
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    background: #f4f4f4;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Title */
+.project-card h3 {
+    margin-bottom: 10px;
+}
+#contact {
+    text-align: center;
+    padding: 50px;
+}
+
+.contact-btn {
+    display: block;
+    width: 250px;
+    margin: 10px auto;
+    padding: 12px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.contact-btn:hover {
+    background: #00c6ff;
+    transform: scale(1.05);
+}
+
+.address {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
